@@ -1,0 +1,135 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f2f2;
+}
+
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.titulo-logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+.boton-menu {
+    background: #7b2148;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.seccion-banner {
+    background-image: url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1400&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+    color: white;
+    width: 100%;
+}
+
+.texto-banner {
+    max-width: 350px;
+    text-align: left;
+}
+
+.texto-banner h1 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.texto-banner p {
+    margin: 5px 0;
+}
+
+.parrafo {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+button {
+    padding: 8px 15px;
+    font-size: 14px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.boton-morado {
+    background: #7b2148;
+    color: white;
+}
+
+
+.seccion-lugares {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.seccion-lugares h2 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.texto-hashtag {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.contenedor-lugares {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.tarjeta {
+    background: white;
+    width: 30%;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 150px;
+}
+
+.tarjeta h3 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.tarjeta p {
+    font-size: 13px;
+    color: #555;
+    padding: 0 10px;
+    margin-bottom: 10px;
+}
